@@ -1,7 +1,7 @@
 // =======================================================
 // WEBSITE NAME (NICKNAME)
 // =======================================================
-var website_name = "INSTANT TOP UP ";
+var website_name = "INSTANT FFX";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
